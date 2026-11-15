@@ -5,6 +5,8 @@ Streams the phone camera over WebSocket, executes allowlisted system commands
 from hand gestures, receives voice input, and captures notes — frames never
 leave your network.
 
+![brain-handcam-relay on a phone](docs/screenshot.png)
+
 ## What it does
 
 | Feature | How |
